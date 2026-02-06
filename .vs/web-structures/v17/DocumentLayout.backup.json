@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "config\\urls.py",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\config\\urls.py",
               "RelativeToolTip": "config\\urls.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-02-05T15:48:34.767Z",
               "EditorCaption": ""
@@ -47,8 +47,7 @@
               "RelativeToolTip": "gallery\\views.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-05T15:45:37.264Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-05T15:45:37.264Z"
             },
             {
               "$type": "Document",
@@ -60,8 +59,7 @@
               "RelativeToolTip": "config\\settings.py",
               "ViewState": "AgIAABUAAAAAAAAAAAAAACcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-05T15:44:01.615Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-05T15:44:01.615Z"
             }
           ]
         }

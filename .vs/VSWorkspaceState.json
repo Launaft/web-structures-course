@@ -2,7 +2,10 @@
   "ExpandedNodes": [
     "",
     "\\config",
-    "\\gallery"
+    "\\gallery",
+    "\\gallery\\templates",
+    "\\gallery\\templates\\gallery"
   ],
+  "SelectedNode": "\\gallery\\templates\\gallery\\index.html",
   "PreviewInSolutionExplorer": false
 }
