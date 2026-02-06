@@ -1,5 +1,4 @@
 ﻿from django.shortcuts import render
-from django.http import HttpResponse
 
 def home(request):
 	fake_database = [
@@ -11,11 +10,11 @@ def home(request):
 
 	context_data = {
 		'page_title': 'Главная галерея',
-		'models_count': 5,
+		'models_count': 4,
 		'assets': fake_database,
 	}
 
 	return render(request, 'gallery/index.html', context_data)
 
 def about(request):
-	return HttpResponse("<h1>О сайте</h1><p>Курс Web Структуры.</p>")
+	return render(request, 'gallery/about.html')
