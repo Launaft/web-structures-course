@@ -2,11 +2,11 @@
 from .models import Asset
 
 def home(request):
-	assets = Asset.objects.all()
+	assets = Asset.objects.all().order_by('-created_at')
 
 	context_data = {
 		'page_title': 'Главная галерея',
-		'models_count': 2,
+		'models_count': len(assets),
 		'assets': assets,
 	}
 
@@ -14,3 +14,6 @@ def home(request):
 
 def about(request):
 	return render(request, 'gallery/about.html')
+
+def upload(request):
+	return render(request, 'gallery/upload.html')

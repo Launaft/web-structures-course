@@ -6,6 +6,6 @@
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery"
   ],
-  "SelectedNode": "\\gallery\\views.py",
+  "SelectedNode": "\\gallery\\templates\\gallery\\index.html",
   "PreviewInSolutionExplorer": false
 }
