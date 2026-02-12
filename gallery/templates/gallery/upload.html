@@ -3,15 +3,35 @@
 <html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
-    <title></title>
+    <title>Загрузка модели</title>
+    <style>
+        body
+        {
+            font-family: sans-serif;
+            max-width: 600px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .form-group {margin-bottom: 1rem; }
+
+        button
+        {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
-    <h1>Загрузка модели</h1>
-    <form>
-        <input type="text" placeholder="название">
-        <input type="file">
-        <button>Загрузить</button>
+    <h1>Загрузить новую 3D модель</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="form-group">
+            {{ form.as_p }}
+        </div>
+        <button type="submit">Загрузить</button>
     </form>
-    <a href="/">Назад</a>
+    <br>
+    <a href="{% url 'home' %}">Вернуться</a>
 </body>
 </html>
