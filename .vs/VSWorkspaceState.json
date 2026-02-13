@@ -3,9 +3,11 @@
     "",
     "\\config",
     "\\gallery",
+    "\\gallery\\static",
+    "\\gallery\\static\\gallery",
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery"
   ],
-  "SelectedNode": "\\gallery\\templates\\gallery\\index.html",
+  "SelectedNode": "\\gallery\\static\\gallery\\style.css",
   "PreviewInSolutionExplorer": false
 }
