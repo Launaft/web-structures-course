@@ -5,9 +5,10 @@
     "\\gallery",
     "\\gallery\\static",
     "\\gallery\\static\\gallery",
+    "\\gallery\\static\\gallery\\js",
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery"
   ],
-  "SelectedNode": "\\gallery\\static\\gallery\\style.css",
+  "SelectedNode": "\\gallery\\static\\gallery\\js\\viewer.js",
   "PreviewInSolutionExplorer": false
 }

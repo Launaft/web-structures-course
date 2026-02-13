@@ -1,10 +1,20 @@
-﻿{% load static %}
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
     <title>3D Storage</title>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    {% load static %}
     <link rel="stylesheet" href="{% static 'gallery/style.css' %}">
 </head>
 <body>
@@ -72,5 +82,21 @@
         <p>&copy; 2026 Web Structers Course</p>
         <a href="/about/">О нас</a>
     </footer>
+
+    <script type="module">
+        import { mountSimpleCube } from "{% static 'gallery/js/viewer.js' %}";
+
+        const containers = document.querySelectorAll('.card-preview');
+        
+        if (containers) {
+            const firstContainer = containers[0];
+            const containerId = firstContainer.id;
+
+            mountSimpleCube(containerId);
+        }
+        else {
+            console.log("Контейнеры не найдены " + containers[0].id)
+        }
+    </script>
 </body>
 </html>
