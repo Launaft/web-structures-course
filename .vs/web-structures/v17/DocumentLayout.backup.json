@@ -93,8 +93,7 @@
               "ViewState": "AgIAABQAAAAAAAAAAAAAAEUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-02-13T02:44:53.816Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -106,8 +105,7 @@
               "RelativeToolTip": "gallery\\static\\gallery\\js\\viewer.js",
               "ViewState": "AgIAADMAAAAAAAAAAAAAAEQAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-02-13T03:39:08.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T03:39:08.537Z"
             },
             {
               "$type": "Document",
@@ -119,8 +117,7 @@
               "RelativeToolTip": "gallery\\forms.py",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-12T13:16:30.329Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T13:16:30.329Z"
             },
             {
               "$type": "Document",
@@ -132,8 +129,7 @@
               "RelativeToolTip": "gallery\\admin.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-09T03:26:06.397Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T03:26:06.397Z"
             },
             {
               "$type": "Document",
@@ -145,8 +141,7 @@
               "RelativeToolTip": "gallery\\models.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-09T03:07:08.866Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T03:07:08.866Z"
             },
             {
               "$type": "Document",
@@ -158,8 +153,7 @@
               "RelativeToolTip": "gallery\\views.py",
               "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-05T15:45:37.264Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-05T15:45:37.264Z"
             },
             {
               "$type": "Document",
@@ -169,7 +163,7 @@
               "RelativeDocumentMoniker": "gallery\\templates\\gallery\\index.html",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html",
               "RelativeToolTip": "gallery\\templates\\gallery\\index.html",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAADUAAABaAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-02-06T03:01:20.916Z",
               "EditorCaption": ""
@@ -184,8 +178,7 @@
               "RelativeToolTip": "gallery\\templates\\gallery\\about.html",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-02-06T03:21:17.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T03:21:17.6Z"
             },
             {
               "$type": "Document",
@@ -197,8 +190,7 @@
               "RelativeToolTip": "gallery\\templates\\gallery\\upload.html",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-02-11T01:45:04.527Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-11T01:45:04.527Z"
             }
           ]
         }

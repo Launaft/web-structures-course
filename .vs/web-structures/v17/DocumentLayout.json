@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\xgame\\Files\\University\\web-structures\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\js\\viewer.js||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\static\\gallery\\js\\viewer.js||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\style.css||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\static\\gallery\\style.css||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\js\\viewer.js||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\static\\gallery\\js\\viewer.js||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\about.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
@@ -90,26 +90,28 @@
               "RelativeDocumentMoniker": "gallery\\static\\gallery\\style.css",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\style.css",
               "RelativeToolTip": "gallery\\static\\gallery\\style.css",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAAEUAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-02-13T02:44:53.816Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "viewer.js",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\js\\viewer.js",
               "RelativeDocumentMoniker": "gallery\\static\\gallery\\js\\viewer.js",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\js\\viewer.js",
               "RelativeToolTip": "gallery\\static\\gallery\\js\\viewer.js",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAEQAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-02-13T03:39:08.537Z"
+              "WhenOpened": "2026-02-13T03:39:08.537Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "forms.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\forms.py",
               "RelativeDocumentMoniker": "gallery\\forms.py",
@@ -157,13 +159,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "index.html",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html",
               "RelativeDocumentMoniker": "gallery\\templates\\gallery\\index.html",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html",
               "RelativeToolTip": "gallery\\templates\\gallery\\index.html",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-02-06T03:01:20.916Z",
               "EditorCaption": ""
