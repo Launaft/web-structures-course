@@ -51,7 +51,7 @@
         <div class="gallery-grid">
             {% for asset in assets %}
                 <div class="asset-card">
-                    <div class="card-preview" id="model-container-{{ asset.id }}" dataurl="{{ asset.file.url }}">
+                    <div class="card-preview" id="model-container-{{ asset.id }}" data-url="{{ asset.file.url }}">
                         Ожидайте...
                     </div>
 
@@ -84,18 +84,25 @@
     </footer>
 
     <script type="module">
-        import { mountSimpleCube } from "{% static 'gallery/js/viewer.js' %}";
+        import { loadModel } from "{% static 'gallery/js/viewer.js' %}";
 
         const containers = document.querySelectorAll('.card-preview');
-        
-        if (containers) {
-            const firstContainer = containers[0];
-            const containerId = firstContainer.id;
 
-            mountSimpleCube(containerId);
+        if (containers) {
+            containers.forEach(container => {
+                const id = container.id;
+                const url = container.dataset.url;
+                
+                if (url) {
+                    loadModel(id, url);
+                }
+                else {
+                    console.error("Для контейнера", id, "ссылка не определена", (url));
+                }
+            });
         }
         else {
-            console.log("Контейнеры не найдены " + containers[0].id)
+            console.error("Контейнеры не найдены");
         }
     </script>
 </body>
