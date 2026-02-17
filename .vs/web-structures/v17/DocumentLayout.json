@@ -11,12 +11,16 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\static\\gallery\\style.css||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\forms.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gallery\\templates\\gallery\\index.html||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\about.html||{3B902123-F8A7-4915-9F01-361F908088D0}",
@@ -41,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\config\\urls.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:config\\urls.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xgame\\Files\\University\\web-structures\\config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +58,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "urls.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\config\\urls.py",
               "RelativeDocumentMoniker": "config\\urls.py",
@@ -71,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "settings.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\config\\settings.py",
               "RelativeDocumentMoniker": "config\\settings.py",
@@ -80,7 +80,8 @@
               "ViewState": "AgIAAGwAAAAAAAAAAAAAAHsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-02-05T15:44:01.615Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -90,7 +91,7 @@
               "RelativeDocumentMoniker": "gallery\\static\\gallery\\style.css",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\style.css",
               "RelativeToolTip": "gallery\\static\\gallery\\style.css",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-02-13T02:44:53.816Z",
               "IsPinned": true,
@@ -104,14 +105,14 @@
               "RelativeDocumentMoniker": "gallery\\static\\gallery\\js\\viewer.js",
               "ToolTip": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\static\\gallery\\js\\viewer.js",
               "RelativeToolTip": "gallery\\static\\gallery\\js\\viewer.js",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAABYAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-02-13T03:39:08.537Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "forms.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\forms.py",
               "RelativeDocumentMoniker": "gallery\\forms.py",
@@ -119,11 +120,12 @@
               "RelativeToolTip": "gallery\\forms.py",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-12T13:16:30.329Z"
+              "WhenOpened": "2026-02-12T13:16:30.329Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "admin.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\admin.py",
               "RelativeDocumentMoniker": "gallery\\admin.py",
@@ -135,7 +137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "models.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\models.py",
               "RelativeDocumentMoniker": "gallery\\models.py",
@@ -147,7 +149,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "views.py",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\views.py",
               "RelativeDocumentMoniker": "gallery\\views.py",
@@ -159,7 +161,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "index.html",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\index.html",
               "RelativeDocumentMoniker": "gallery\\templates\\gallery\\index.html",
@@ -167,12 +169,11 @@
               "RelativeToolTip": "gallery\\templates\\gallery\\index.html",
               "ViewState": "AgIAAFcAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-02-06T03:01:20.916Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T03:01:20.916Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "about.html",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\about.html",
               "RelativeDocumentMoniker": "gallery\\templates\\gallery\\about.html",
@@ -184,7 +185,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "upload.html",
               "DocumentMoniker": "C:\\Users\\xgame\\Files\\University\\web-structures\\gallery\\templates\\gallery\\upload.html",
               "RelativeDocumentMoniker": "gallery\\templates\\gallery\\upload.html",

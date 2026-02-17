@@ -21,6 +21,8 @@ export function loadModel(containerId, modelURL) {
 	renderer.setSize(container.clientWidth, container.clientHeight);
 	renderer.setPixelRatio(window.devicePixelRatio);
 	renderer.outputColorSpace = THREE.SRGBColorSpace;
+	renderer.toneMapping = THREE.ACESFilmicToneMapping;
+	renderer.toneMappingExposure = 1.0;
 
 	container.innerHTML = '';
 	container.appendChild(renderer.domElement);
@@ -44,19 +46,41 @@ export function loadModel(containerId, modelURL) {
 	const roomEnvironment = new RoomEnvironment(renderer);
 	scene.environment = pmremGenerator.fromScene(roomEnvironment).texture;
 
+	const loaderDiv = document.createElement('div');
+	loaderDiv.classname = 'loader-overlay';
+	loaderDiv.innerHTML = `
+		<div style="color: #666; font-size: 0.9rem;">Загрузка...</div>
+		<div class="progress-bar">
+			<div class="progress-fill"></div>
+		</div>
+	`;
+
+	container.appendChild(loaderDiv);
+	
+	const progressFill = loaderDiv.querySelector('.progress-fill');
+
 	const loader = new GLTFLoader();
-	loader.load(modelURL, (gltf) => {
+	loader.load(modelURL,
+		(gltf) => {
 			const model = gltf.scene;
 
 			fitCameraToObject(camera, model, controls);
 
 			scene.add(model);
 
+			loaderDiv.style.opacity = '0';
+			setTimeout(() => { loaderDiv.remove() }, 300);
+
 			console.log("3D модель загружена в", containerId);
 		},
-		undefined,
+		(xhr) => {
+			if (xhr.total > 0) {
+				const percent = (xhr.loaded / xhr.total) * 100;
+				progressFill.style.width = percent + '%';
+			}
+		},
 		(error) => {
-			container.innerHTML = 'Error';
+			container.innerHTML = ` <div class="error-msg">Ошибка загрузки<br><small>Проверьте файл</small></div>`;
 
 			console.error('Ошибка загрузки: ', error, "/n в", containerId);
 		}
@@ -75,7 +99,7 @@ export function loadModel(containerId, modelURL) {
 
 	window.addEventListener('resize', () => {
 		camera.aspect = container.clientWidth / container.clientHeight;
-		camera.updateProjectMatrix();
+		camera.updateProjectionMatrix();
 
 		renderer.setSize(container.clientWidth, container.clientHeight)
 	});
