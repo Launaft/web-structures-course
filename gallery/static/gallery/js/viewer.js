@@ -39,7 +39,7 @@ export function loadModel(containerId, modelURL) {
 	scene.environment = pmremGenerator.fromScene(roomEnvironment).texture;
 
 	const loaderDiv = document.createElement('div');
-	loaderDiv.classname = 'loader-overlay';
+	loaderDiv.className = 'loader-overlay';
 	loaderDiv.innerHTML = `
 		<div style="color: #666; font-size: 0.9rem;">Загрузка...</div>
 		<div class="progress-bar">

@@ -51,8 +51,16 @@
         <div class="gallery-grid">
             {% for asset in assets %}
                 <div class="asset-card">
-                    <div class="card-preview" id="model-container-{{ asset.id }}" data-url="{{ asset.file.url }}">
-                        Ожидайте...
+                    <div class="card-preview js-load-3d" id="model-container-{{ asset.id }}" data-url="{{ asset.file.url }}"
+                    {% if asset.preview_image %}
+                        style = "background-image: url('{{ asset.preview_image.url }}')"
+                    {% endif %}
+                    >
+                        {% if asset.preview_image %}
+                            <div class="play-btn">▶</div>
+                        {% else %}
+                            <span style="font-size: 2rem;">Нет превью</span>
+                        {% endif %}
                     </div>
 
                     <div class="card-info">
@@ -86,19 +94,26 @@
     <script type="module">
         import { loadModel } from "{% static 'gallery/js/viewer.js' %}";
 
-        const containers = document.querySelectorAll('.card-preview');
+        const containers = document.querySelectorAll('.js-load-3d');
 
         if (containers) {
             containers.forEach(container => {
-                const id = container.id;
-                const url = container.dataset.url;
+                container.addEventListener('click', function() {
+                    if (this.querySelector('canvas')) return;
+
+                    container.style = "background: radial-gradient(circle, #ffffff, #e0e0e0);";
+                    this.innerHTML = '';
+
+                    const id = this.id;
+                    const url = this.dataset.url;
                 
-                if (url) {
-                    loadModel(id, url);
-                }
-                else {
-                    console.error("Для контейнера", id, "ссылка не определена", (url));
-                }
+                    if (url) {
+                        loadModel(id, url);
+                    }
+                    else {
+                        console.error("Для контейнера", id, "ссылка не определена", (url));
+                    }
+                    });
             });
         }
         else {

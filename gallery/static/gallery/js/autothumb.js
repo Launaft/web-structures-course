@@ -23,7 +23,7 @@ else {
 }
 
 function generateThumbnail(modelURL) {
-	previewContainer.innerHTML = 'Генерация изображений...';
+	previewContainer.innerHTML = 'Генерация изображения...';
 
 	const width = 300;
 	const height = 200;
@@ -60,7 +60,7 @@ function generateThumbnail(modelURL) {
 			scene.add(model);
 
 			const fov = camera.fov * (Math.PI / 180);
-			let cameraZ = Math.abs(maxDimension / 2 / Math.tan(fov / 2) * 1.5);
+			let cameraZ = Math.abs(maxDimension / 2 / Math.tan(fov / 2)) * 1.5;
 			camera.position.set(cameraZ * 0.5, cameraZ * 0.5, cameraZ);
 			camera.lookAt(0, 0, 0);
 
