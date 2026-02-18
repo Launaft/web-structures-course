@@ -12,7 +12,6 @@ export function loadModel(containerId, modelURL) {
 	}
 
 	const scene = new THREE.Scene();
-	//scene.background = new THREE.Color(0xf5f5f5);
 
 	const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
 	camera.position.z = 2;
@@ -32,13 +31,6 @@ export function loadModel(containerId, modelURL) {
 	controls.dampingFactor = 0.05;
 	controls.minDistance = 0.1;
 	controls.maxDistance = 50;
-
-	//const ambientLight = new THREE.AmbientLight(0xffffff, 1);
-	//scene.add(ambientLight);
-
-	//const directionalLight = new THREE.DirectionalLight(0xffffff, 2);
-	//directionalLight.position.set(5, 10, 7);
-	//scene.add(directionalLight);
 
 	const pmremGenerator = new THREE.PMREMGenerator(renderer);
 	pmremGenerator.compileEquirectangularShader();

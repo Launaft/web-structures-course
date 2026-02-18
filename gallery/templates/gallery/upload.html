@@ -29,9 +29,28 @@
         <div class="form-group">
             {{ form.as_p }}
         </div>
-        <button type="submit">Загрузить</button>
+        <div style="margin-bottom: 20px;">
+            <p>Превью модели</p>
+            <div id="preview-container" style="width: 300px; height: 200px; background: #eee; border: 1px solid #ccc;">
+                <span style="display: block; padding: 80px 0; text-align: center; color: #999;">Сначала загрузите модель</span>
+            </div>
+
+            <input type="hidden" name="image-data" id="image-data-id">
+        </div>
+        <button type="submit" id="submit-btn" disabled>Загрузить</button>
     </form>
     <br>
     <a href="{% url 'home' %}">Вернуться</a>
+
+    {% load static %}
+     <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="{% static 'gallery/js/autothumb.js' %}"></script>
 </body>
 </html>

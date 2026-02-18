@@ -1,4 +1,6 @@
-﻿from django.shortcuts import render, redirect
+﻿import base64
+from django.core.files.base import ContentFile
+from django.shortcuts import render, redirect
 from django.contrib import messages
 from .models import Asset
 from .forms import AssetForm
@@ -23,9 +25,21 @@ def upload(request):
 		form = AssetForm(request.POST, request.FILES)
 
 		if form.is_valid():
-			form.save()
+			new_asset = form.save(commit=False)
+			image_preview_data = request.POST.get('image-data')
+
+			if image_preview_data:
+				format, imgstr = image_preview_data.split(';base64,')
+				ext = format.split('/')[-1]
+				data = base64.b64decode(imgstr)
+				file_name = f"{new_asset.title}_thumb.{ext}"
+				new_asset.preview_image.save(file_name, ContentFile(data), save=False)
+
+			new_asset.save()
+
 			messages.success(request, "Файл успешно загружен!")
 			saved = True
+
 			return redirect('home')
 	else:
 		form = AssetForm()
