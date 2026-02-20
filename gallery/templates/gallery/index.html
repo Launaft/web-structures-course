@@ -47,6 +47,29 @@
         <h2>Доступные ассеты:</h2>
     </header>
 
+    <div class="toolbar">
+        <form action="{% url 'home' %}" method="get" style="display: flex; width: 100%; gap: 10px; align-items: center;">
+
+            <input type="text" name="q" class="search-input" placeholder="Найти 3D модель..." value = "{{ request.GET.q|default:'' }}">
+
+            <select name="ordering" class="sort-select" onchange="this.form.submit()">
+                <option value="new" {% if request.GET.ordering == 'new' %} selected {% endif %}>Сначала новые</option>
+                <option value="old" {% if request.GET.ordering == 'old' %} selected {% endif %}>Сначала старые</option>
+                <option value="name" {% if request.GET.ordering == 'name' %} selected {% endif %}>По алфавиту (A-Z)</option>
+            </select>
+            <select name="period" class="sort-select" onchange="this.form.submit()">
+                <option value="all" {% if request.GET.period == 'all' %} selected {% endif %}>За всё время</option>
+                <option value="today" {% if request.GET.period == 'today' %} selected {% endif %}>Только за сегодня</option>
+                <option value="this_month" {% if request.GET.period == 'this_month' %} selected {% endif %}>Только за месяц</option>
+            </select>
+
+            <button type="submit" class="search-btn">Найти</button>
+            {% if request.GET.q or request.GET.ordering %}
+                <a href="{% url 'home' %}" class="reset-link">Сбросить</a>
+            {% endif %}
+        </form>
+    </div>
+
     <main>
         <div class="gallery-grid">
             {% for asset in assets %}
@@ -81,7 +104,15 @@
                     {% endif %}
                 </div>
             {% empty %}
-                <p>Нет доступных моделей.</p>
+                <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
+                    {% if request.GET.q %}
+                        <h3>По запросу "<b>{{ request.GET.q }}</b>" ничего не найдено</h3>
+                        <p>Попробуй изменить запрос или <a href="{% url 'home '%}">сбросить фильтры</a>.</p>
+                    {% else %}
+                        <h3>Нет доступных моделей</h3>
+                        <p>Будьте первым!<p>
+                    {% endif %}
+                </div>
             {% endfor %}
         </div>
     </main>

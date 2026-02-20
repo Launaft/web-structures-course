@@ -1,12 +1,34 @@
 ﻿import base64
+from datetime import timedelta as timedelta
 from django.core.files.base import ContentFile
 from django.shortcuts import render, redirect
+from django.db.models import Q
+from django.utils import timezone
 from django.contrib import messages
 from .models import Asset
 from .forms import AssetForm
 
 def home(request):
-	assets = Asset.objects.all().order_by('-created_at')
+	search_query = request.GET.get('q', '')
+	ordering = request.GET.get('ordering', 'new')
+	period = request.GET.get('period', 'all')
+
+	assets = Asset.objects.all()
+
+	if search_query:
+		assets = assets.filter(title__icontains=search_query)
+
+	if ordering == 'new':
+		assets = assets.order_by('-created_at')
+	elif ordering == 'old':
+		assets = assets.order_by('created_at')
+	else:
+		assets = assets.order_by('title')
+
+	if period == 'today':
+		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=1))
+	elif period == 'this_month':
+		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=30))
 
 	context_data = {
 		'page_title': 'Главная галерея',
