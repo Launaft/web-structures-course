@@ -5,6 +5,7 @@ from django.shortcuts import render, redirect
 from django.db.models import Q
 from django.utils import timezone
 from django.contrib import messages
+from django.core.paginator import Paginator
 from .models import Asset
 from .forms import AssetForm
 
@@ -30,10 +31,14 @@ def home(request):
 	elif period == 'this_month':
 		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=30))
 
+	paginator = Paginator(assets, 9)
+	page_number = request.GET.get('page')
+	page_obj = paginator.get_page(page_number)
+
 	context_data = {
 		'page_title': 'Главная галерея',
 		'models_count': len(assets),
-		'assets': assets,
+		'page_obj': page_obj,
 	}
 
 	return render(request, 'gallery/index.html', context_data)
