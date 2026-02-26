@@ -16,6 +16,10 @@
 
     {% load static %}
     <link rel="stylesheet" href="{% static 'gallery/style.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&display=swap" rel="stylesheet">
 </head>
 <body>
     {% if messages %}
@@ -33,7 +37,7 @@
             <div class="toolbar">
                 <form action="{% url 'home' %}" method="get" style="display: flex; width: 100%; gap: 10px; align-items: center;">
 
-                    <input type="text" name="q" class="search-input" placeholder="Найти 3D модель..." value = "{{ request.GET.q|default:'' }}">
+                    <input type="text" name="q" class="search-input" placeholder="Что ищем?" value = "{{ request.GET.q|default:'' }}">
 
                     <select name="ordering" class="sort-select" onchange="this.form.submit()">
                         <option value="new" {% if request.GET.ordering == 'new' %} selected {% endif %}>Сначала новые</option>
@@ -56,15 +60,19 @@
         </header>
 
         <main>
-            <p>Добро пожаловать в систему хранения</p>
-            <hr>
+            <div class="counter">
                 {% if models_count > 0 %}
-                    <p>Сейчас в базе: <b>{{ models_count }}</b> моделей.</p>
+                    {% if request.GET.q or request.GET.ordering %}
+                        <p class="counter-text">По твоему запросу найдено <b>{{ models_count }}</b> моделей</p>
+                    {% else %}
+                        <p class="counter-text">Тебя уже ждут <b> {{ models_count }} </b> моделей!</p>
+                    {% endif %}
                 {% else %}
                     <p>База пуста. Загрузите что-нибудь!</p>
                 {% endif %}
-            </hr>
-            <a href="{% url 'upload' %}" class="btn" style="background-color": #28a745>Загрузить модель</a>
+            </div>
+            
+            <!-- <a href="{% url 'upload' %}" class="btn" style="background-color": #28a745>Загрузить модель</a> -->
 
             {% load gallery_extras %}
 

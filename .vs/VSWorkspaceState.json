@@ -3,8 +3,6 @@
     "",
     "\\config",
     "\\gallery",
-    "\\gallery\\static\\gallery",
-    "\\gallery\\static\\gallery\\js",
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery",
     "\\gallery\\templatetags"
