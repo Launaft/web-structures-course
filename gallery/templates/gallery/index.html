@@ -42,13 +42,15 @@
                     <select name="ordering" class="sort-select" onchange="this.form.submit()">
                         <option value="new" {% if request.GET.ordering == 'new' %} selected {% endif %}>Сначала новые</option>
                         <option value="old" {% if request.GET.ordering == 'old' %} selected {% endif %}>Сначала старые</option>
-                        <option value="name" {% if request.GET.ordering == 'name' %} selected {% endif %}>По алфавиту (A-Z)</option>
+                        <option value="alphabet" {% if request.GET.ordering == 'alphabet' %} selected {% endif %}>По алфавиту (A-Z)</option>
+                        <option value="alphabet-backward" {% if request.GET.ordering == 'alphabet-backward' %} selected {% endif %}>В обратном порядке (Z-A)</option>
                     </select>
 
                     <select name="period" class="sort-select" onchange="this.form.submit()">
                         <option value="all" {% if request.GET.period == 'all' %} selected {% endif %}>За всё время</option>
-                        <option value="today" {% if request.GET.period == 'today' %} selected {% endif %}>Только за сегодня</option>
-                        <option value="this_month" {% if request.GET.period == 'this_month' %} selected {% endif %}>Только за месяц</option>
+                        <option value="today" {% if request.GET.period == 'today' %} selected {% endif %}>За сегодня</option>
+                        <option value="week" {% if request.GET.period == 'week' %} selected {% endif %}>За неделю</option>
+                        <option value="month" {% if request.GET.period == 'month' %} selected {% endif %}>За месяц</option>
                     </select>
 
                     <button type="submit" class="search-btn">Найти</button>
@@ -67,8 +69,6 @@
                     {% else %}
                         <p class="counter-text">Тебя уже ждут <b> {{ models_count }} </b> моделей!</p>
                     {% endif %}
-                {% else %}
-                    <p>База пуста. Загрузите что-нибудь!</p>
                 {% endif %}
             </div>
             
@@ -112,7 +112,7 @@
                     <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
                         {% if request.GET.q %}
                             <h3>По запросу "<b>{{ request.GET.q }}</b>" ничего не найдено</h3>
-                            <p>Попробуй изменить запрос или <a href="{% url 'home '%}">сбросить фильтры</a>.</p>
+                            <p>Попробуй изменить запрос или <a href="{% url 'home' %}">сбросить фильтры</a>.</p>
                         {% else %}
                             <h3>Нет доступных моделей</h3>
                             <p>Будьте первым!<p>

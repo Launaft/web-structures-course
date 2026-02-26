@@ -19,17 +19,8 @@ def home(request):
 	if search_query:
 		assets = assets.filter(title__icontains=search_query)
 
-	if ordering == 'new':
-		assets = assets.order_by('-created_at')
-	elif ordering == 'old':
-		assets = assets.order_by('created_at')
-	else:
-		assets = assets.order_by('title')
-
-	if period == 'today':
-		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=1))
-	elif period == 'this_month':
-		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=30))
+	assets = order_assets(assets, ordering)
+	assets = filter_assets_by_period(assets, period)
 
 	paginator = Paginator(assets, 9)
 	page_number = request.GET.get('page')
@@ -42,6 +33,28 @@ def home(request):
 	}
 
 	return render(request, 'gallery/index.html', context_data)
+
+def order_assets(assets, ordering):
+	if ordering == 'new':
+		assets = assets.order_by('-created_at')
+	elif ordering == 'old':
+		assets = assets.order_by('created_at')
+	elif ordering == 'alphabet':
+		assets = assets.order_by('title')
+	else:
+		assets = assets.order_by('-title')
+
+	return assets
+
+def filter_assets_by_period(assets, period):
+	if period == 'today':
+		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=1))
+	elif period == 'week':
+		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=7))
+	elif period == 'month':
+		assets = assets.filter(created_at__gte=timezone.now() - timedelta(days=30))
+
+	return assets
 
 def about(request):
 	return render(request, 'gallery/about.html')
