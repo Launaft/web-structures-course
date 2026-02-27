@@ -13,7 +13,28 @@
             padding: 0 1rem;
         }
 
-        .form-group {margin-bottom: 1rem; }
+        .form-group {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            display: flex;
+            flex-grow: 1;
+        }
+
+        label {
+            padding: 10px;
+        }
+
+        input {
+            flex-grow: 1;
+	        padding: 4px 15px;
+	        border: 1px solid #ddd;
+	        border-radius: 6px;
+	        font-size: 1rem;
+        }
 
         button
         {
@@ -23,24 +44,29 @@
     </style>
 </head>
 <body>
-    <h1>Загрузить новую 3D модель</h1>
-    <form method="post" enctype="multipart/form-data">
-        {% csrf_token %}
-        <div class="form-group">
-            {{ form.as_p }}
-        </div>
-        <div style="margin-bottom: 20px;">
-            <p>Превью модели</p>
-            <div id="preview-container" style="width: 300px; height: 200px; background: #eee; border: 1px solid #ccc;">
-                <span style="display: block; padding: 80px 0; text-align: center; color: #999;">Сначала загрузите модель</span>
+    <header>
+        <h1>Загрузить новую 3D модель</h1>
+    </header>
+    
+    <main>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <div class="form-group">
+                {{ form.as_p }}
             </div>
+            <div style="margin-bottom: 20px;">
+                <p>Превью модели</p>
+                <div id="preview-container" style="width: 300px; height: 200px; background: #eee; border: 1px solid #ccc;">
+                    <span style="display: block; padding: 80px 0; text-align: center; color: #999;">Сначала загрузите модель</span>
+                </div>
 
-            <input type="hidden" name="image-data" id="image-data-id">
-        </div>
-        <button type="submit" id="submit-btn" disabled>Загрузить</button>
-    </form>
-    <br>
-    <a href="{% url 'home' %}">Вернуться</a>
+                <input type="hidden" name="image-data" id="image-data-id">
+            </div>
+            <button type="submit" id="submit-btn" disabled>Загрузить</button>
+        </form>
+        <br>
+        <a href="{% url 'home' %}">Вернуться</a>
+    </main>
 
     <footer>
         <div style="background: white; padding: 20px;">
