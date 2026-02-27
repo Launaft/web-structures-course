@@ -6,10 +6,11 @@
     "\\gallery\\static",
     "\\gallery\\static\\gallery",
     "\\gallery\\static\\gallery\\img",
+    "\\gallery\\static\\gallery\\js",
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery",
     "\\gallery\\templatetags"
   ],
-  "SelectedNode": "\\gallery\\static\\gallery\\img\\logo-short.png",
+  "SelectedNode": "\\gallery\\static\\gallery\\js\\viewer.js",
   "PreviewInSolutionExplorer": false
 }

@@ -41,7 +41,7 @@ export function loadModel(containerId, modelURL) {
 	const loaderDiv = document.createElement('div');
 	loaderDiv.className = 'loader-overlay';
 	loaderDiv.innerHTML = `
-		<div style="color: #666; font-size: 0.9rem;">Загрузка...</div>
+		<div style="color: #666; font-size: 0.9rem;">Загружаем модель...</div>
 		<div class="progress-bar">
 			<div class="progress-fill"></div>
 		</div>
@@ -82,7 +82,6 @@ export function loadModel(containerId, modelURL) {
 		requestAnimationFrame(animate);
 
 		controls.update();
-		//scene.rotation.y += 0.005;
 
 		renderer.render(scene, camera);
 	}
