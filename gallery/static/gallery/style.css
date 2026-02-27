@@ -16,6 +16,15 @@ main {
 	padding-top: 80px;
 }
 
+.logo-btn {
+	display: inline-block;
+	background-image: url('../gallery/img/logo-short.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 40px;
+	padding: 20px;
+}
+
 /* Search Field */
 
 .toolbar {
@@ -205,7 +214,10 @@ main {
 	color: white;
 	padding: 8px 16px;
 	border-radius: 6px;
-	font-size: 0.9rem;
+	font-size: 1rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
 }
 
 .btn:hover {

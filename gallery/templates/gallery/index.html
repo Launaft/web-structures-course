@@ -36,6 +36,8 @@
         <header>
             <div class="toolbar">
                 <form action="{% url 'home' %}" method="get" style="display: flex; width: 100%; gap: 10px; align-items: center;">
+                    
+                    <a href="{% url 'home' %}" style="padding-right: 10px"><img class="logo-btn"></img></a>
 
                     <input type="text" name="q" class="search-input" placeholder="Что ищем?" value = "{{ request.GET.q|default:'' }}">
 
@@ -56,6 +58,8 @@
                     <button type="submit" class="search-btn">Найти</button>
                     {% if request.GET.q or request.GET.ordering %}
                         <a href="{% url 'home' %}" class="reset-link">Сбросить</a>
+                    {% else %}
+                        <a href="{% url 'upload' %}" class="btn" style="background-color": #28a745>Загрузить модель</a>
                     {% endif %}
                 </form>
             </div>
@@ -71,8 +75,6 @@
                     {% endif %}
                 {% endif %}
             </div>
-            
-            <!-- <a href="{% url 'upload' %}" class="btn" style="background-color": #28a745>Загрузить модель</a> -->
 
             {% load gallery_extras %}
 

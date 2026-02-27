@@ -3,9 +3,13 @@
     "",
     "\\config",
     "\\gallery",
+    "\\gallery\\static",
+    "\\gallery\\static\\gallery",
+    "\\gallery\\static\\gallery\\img",
     "\\gallery\\templates",
     "\\gallery\\templates\\gallery",
     "\\gallery\\templatetags"
   ],
+  "SelectedNode": "\\gallery\\static\\gallery\\img\\logo-short.png",
   "PreviewInSolutionExplorer": false
 }
