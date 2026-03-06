@@ -29,4 +29,5 @@ urlpatterns = [
     path('', home, name='home'),
     path('about/', about, name='about'),
     path('upload/', upload, name='upload'),
+    path(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT),
 ]
