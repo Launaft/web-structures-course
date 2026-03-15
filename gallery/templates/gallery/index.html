@@ -69,9 +69,45 @@
             <div class="counter">
                 {% if models_count > 0 %}
                     {% if request.GET.q or request.GET.ordering %}
-                        <p class="counter-text">По твоему запросу найдено <b>{{ models_count }}</b> моделей</p>
+                        <p class="counter-text">
+                        По твоему запросу
+                            {% if last_number == 1 %}
+                                найдена
+                            {% elif models_count == 11 %}
+                                найдено
+                            {% else %}
+                                найдено
+                            {% endif %}
+                        <b>{{ models_count }}</b>
+                            {% if last_number == 1 %}
+                                модель
+                            {% elif models_count > 10 and models_count < 20 %}
+                                моделей
+                            {% elif last_number < 5 %}
+                                модели
+                            {% else %}
+                                моделей
+                            {% endif %}
+                        </p>
                     {% else %}
-                        <p class="counter-text">Тебя уже ждут <b> {{ models_count }} </b> моделей!</p>
+                        <p class="counter-text">
+                        Тебя уже 
+                            {% if last_number == 1 %}
+                                ждёт
+                            {% else %}
+                                ждут
+                            {% endif %}
+                        <b> {{ models_count }} </b>
+                            {% if last_number == 1 %}
+                                модель!
+                            {% elif models_count > 10 and models_count < 20 %}
+                                моделей!
+                            {% elif last_number < 5 %}
+                                модели!
+                            {% else %}
+                                моделей!
+                            {% endif %}
+                        </p>
                     {% endif %}
                 {% endif %}
             </div>
@@ -117,28 +153,30 @@
                             <p>Попробуй изменить запрос или <a href="{% url 'home' %}">сбросить фильтры</a>.</p>
                         {% else %}
                             <h3>Нет доступных моделей</h3>
-                            <p>Будьте первым!<p>
+                            <p>Будьте <a href="{% url 'upload' %}">первым</a>!<p>
                         {% endif %}
                     </div>
                 {% endfor %}
             </div>
 
             <div class="pagination">
-                <span class="step-links">
-                    {% if page_obj.has_previous %}
-                        <a href="?{% param_replace request page=1 %}">&laquo; Первая</a>
-                        <a href="?{% param_replace request page=page_obj.previous_page_number %}">Назад</a>
-                    {% endif %}
+                {% if models_count > 0 %}
+                    <span class="step-links">
+                        {% if page_obj.has_previous %}
+                            <a href="?{% param_replace request page=1 %}">&laquo; Первая</a>
+                            <a href="?{% param_replace request page=page_obj.previous_page_number %}">Назад</a>
+                        {% endif %}
 
-                    <span class="current-page">
-                        Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}
+                        <span class="current-page">
+                            Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}
+                        </span>
+
+                        {% if page_obj.has_next %}
+                            <a href="?{% param_replace request page=page_obj.next_page_number %}">Далее</a>
+                            <a href="?{% param_replace request page=page_obj.paginator.num_pages %}">Последняя &raquo;</a>
+                        {% endif %}
                     </span>
-
-                    {% if page_obj.has_next %}
-                        <a href="?{% param_replace request page=page_obj.next_page_number %}">Далее</a>
-                        <a href="?{% param_replace request page=page_obj.paginator.num_pages %}">Последняя &raquo;</a>
-                    {% endif %}
-                </span>
+                {% endif %}
             </div>
         </main>
 

@@ -29,6 +29,7 @@ def home(request):
 	context_data = {
 		'page_title': 'Главная галерея',
 		'models_count': len(assets),
+		'last_number': len(assets) % 10,
 		'page_obj': page_obj,
 	}
 

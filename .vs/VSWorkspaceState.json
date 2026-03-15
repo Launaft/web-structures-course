@@ -1,8 +1,11 @@
 {
   "ExpandedNodes": [
     "",
-    "\\config"
+    "\\config",
+    "\\gallery",
+    "\\gallery\\templates",
+    "\\gallery\\templates\\gallery"
   ],
-  "SelectedNode": "\\requirements.txt",
+  "SelectedNode": "\\gallery\\templates\\gallery\\upload.html",
   "PreviewInSolutionExplorer": false
 }
